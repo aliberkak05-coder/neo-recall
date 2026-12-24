@@ -4,7 +4,7 @@ maybe
 perhaps
 I believe
 it seems
-likely
 possibly
-I recall
 as far as I know
+I am not sure
+if I remember correctly
