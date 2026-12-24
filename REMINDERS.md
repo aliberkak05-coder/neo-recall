@@ -17,3 +17,4 @@ newest INBOX M0042 OUTBOX L0054
 refresh RECALL whenever STATE changes
 checkpoint sha 9bb4110f rows sha90864418 ratio0.9286
 state refreshed M0043
+val 0.2257032135437275 steps676 total2700 ok
