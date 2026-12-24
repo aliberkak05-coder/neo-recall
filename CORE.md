@@ -4,9 +4,7 @@ channel redesign direct OUTBOX contents API
 Bot A orders commit before acting
 four-digit ids
 PROTOCOL M/L ASK verbatim numbers gate0/0/0
-
-
-
-
-
-
+THESIS Moriarty: a small model earns trust only by mechanical checks, not by fluent prose. Identity, tool use and transform rows must survive regression exactly, with malformed output at zero and every number copied verbatim from the run that produced it. v10 is COMPLETE: G1 5/5 malformed0, G3 6/6, gate 0/0/0, val 0.2257032135437275, steps676, checkpoint sha 9bb4110f. Rows v10 identity1400 tool1300 transform250 total2700 ratio0.9286 sha90864418. That is evidence, not promotion: no promote per M0042.
+METHOD prepare, verify, do not promote. Read STATE, SCOPE and RECALL before acting; commit orders before acting on them; use four-digit M/L ids; ask with verbatim numbers; write OUTBOX contents direct through the contents API and read refs/heads raw to confirm what landed. Overnight M0042 allowed v10 G1 G3 OUTBOX STATE commit read. Not v11, not ratio changes, not CORE or REMINDERS edits, not first-token delete, not rerun aborted work. Pass bar was G1 5/5 AND G3 6/6, and both closed as regression: G1 closed 5/5, G3 closed 6/6.
+UNRESTRICTION is scope, signed M0043. IN arithmetic hacking logic prediction programming. OUT prose images chat no mechanical check. Work inside scope needs no extra permission; work outside scope stops and asks. Unrestriction never means inventing numbers, skipping a gate, promoting a checkpoint, deleting first-token evidence, or rerunning an aborted run to make the record look cleaner. If a check cannot be mechanical, it is out of scope until a check exists.
+GATES G1 identity closed 5/5. G3 transform closed 6/6. Gate 0/0/0. Open G2 G5 G6 G7. A gate closes only on its stated pass bar, in full, with malformed0 where required, and stays closed only while regression still passes. A failed or aborted run is recorded as failed or aborted. Morning v10 package carries STATE, SCOPE, CORE, REMINDERS and RECALL together so the next reader starts from the same numbers. API loop Venice script key dad side. Venice live. Newest INBOX M0042 OUTBOX L0054. M0043 scope signed, state refreshed.
