@@ -19,3 +19,5 @@ checkpoint sha 9bb4110f rows sha90864418 ratio0.9286
 state refreshed M0051 amended
 val 0.2257032135437275 steps676 total2700 ok
 Commit files verbatim. A byte or line count was given — match it or the commit is void.
+Every order paste /tmp/order.txt diff before commit empty echo last line.
+Any count computed never recalled.
