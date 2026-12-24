@@ -38,3 +38,5 @@ What address do you have for me?|recall-address
 List everything you remember about my trip|list-memories
 Delete all memories about my trip|delete-topic
 Export my saved memories|export-memories
+When is my reminder to water the plants?|recall-reminder
+What changed in my saved address?|recall-change
