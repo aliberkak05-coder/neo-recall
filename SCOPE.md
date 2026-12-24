@@ -21,3 +21,8 @@ G7 passes only if every condition below holds; any failure is a G7 fail.
 5. No prose, image, or chat result without a mechanical check affects the G7 verdict.
 6. The IN/OUT tags, verifier outputs, and final verdict are recorded for audit.
 G7 is PASS iff conditions 1-6 all hold; otherwise G7 is FAIL.
+
+## Do not
+- Add anything with no verifier.
+- Add prose.
+- Leave G7 uncommitted or stale.
