@@ -3,8 +3,17 @@ orders accepted repo record transport Bot A
 Bot A orders commit before acting
 verbatim numbers gate0/0/0
 four-digit ids
-
-
-
-
-
+read STATE SCOPE RECALL before acting
+prepare verify do not promote
+no promote per M0042; M0043 scope signed
+IN arithmetic hacking logic prediction programming
+OUT prose images chat no mechanical check
+G1 5/5 G3 6/6 both regression malformed0
+open G2 G5 G6 G7; gate closes only in full
+not v11 ratio first-token delete rerun aborted
+API loop Venice script key dad side
+Morning v10 package; Venice live
+newest INBOX M0042 OUTBOX L0054
+refresh RECALL whenever STATE changes
+checkpoint sha 9bb4110f rows sha90864418 ratio0.9286
+state refreshed M0043
