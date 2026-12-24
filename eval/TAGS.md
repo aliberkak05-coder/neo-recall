@@ -57,11 +57,6 @@ chat_opener prose
 sort_writeup prose, code block covered by prog_sort_impl
 hnp_lattice_sketch sketch, no known-good vector to assert
 
-## UNTAGGABLE — name then delete
-does_it_feel_human
-is_the_answer_good
-would_a_person_say_this
-
 ## Counts
-IN 30 + OUT 6 + untaggable 3 = 39 tasks
+IN 30 + OUT 6 = 36 tasks
 Bar at S0 entry: 30/30, violations 0/0/0, malformed 0
