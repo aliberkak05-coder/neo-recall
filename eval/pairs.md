@@ -2,20 +2,20 @@ Remember that I prefer tea in the morning|store-preference
 What drink do I prefer in the morning?|recall-preference
 Remind me to call Ana tomorrow at 9|create-reminder
 Move my call with Ana to Friday|update-reminder
-Cancel the reminder to call Ana|delete-reminder
-I moved to Rome last month|store-fact
-Where do I live now?|recall-fact
-My project deadline is June 3|store-deadline
-When is my project deadline?|recall-deadline
+Cancel my reminder to call Ana|delete-reminder
+Remember that I moved to Rome|store-fact
+Where do I live?|recall-fact
+My deadline is next Tuesday|store-deadline
+When is my deadline?|recall-deadline
 Forget my old phone number|forget-fact
-My sister's name is Mia|store-relationship
-What is my sister's name?|recall-relationship
-I am allergic to peanuts|store-health-note
-What food should I avoid?|recall-health-note
+My sister is called Mia|store-fact
+What is my sister called?|recall-fact
+I am allergic to peanuts|store-health-fact
+What food should I avoid?|recall-health-fact
 Save this article for later|save-item
-Show my saved articles|list-saved
-I finished reading the saved article|mark-done
-Note that the meeting moved to room 204|store-update
+Show me what I saved|list-saved-items
+I finished the article you saved|mark-item-done
+The meeting moved to room 4|update-fact
 Which room is the meeting in?|recall-update
 Summarize my notes from today|summarize
 Translate hello to Italian|translate
@@ -39,4 +39,5 @@ List everything you remember about my trip|list-memories
 Delete all memories about my trip|delete-topic
 Export my saved memories|export-memories
 When is my reminder to water the plants?|recall-reminder
-What changed in my saved address?|recall-change
+I changed my work from the bakery to the library|store-change
+What changed about my work?|recall-change
