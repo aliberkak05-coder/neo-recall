@@ -2,7 +2,4 @@
 pointer RECALL.md CORE.md REMINDERS.md STATE.md
 INBOX/ OUTBOX/
 newest INBOX M0041 OUTBOX L0045
-
-
-
-
+M0051 amended closed G7 G2
