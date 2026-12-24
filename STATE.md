@@ -1,12 +1,1 @@
-# STATE
-v9 G3 6/6 G1 4/5
-identity2000 tool1110 allowed11729 violations0/0/0
-G4 done early
-CONTROLS rows sha3c277ff0b863b3fd067a513bee5c75e3db3dd6379bb4790d61ac3a6584e16cea mix29f1944ec780519e662c810589bc64f29abe78e522c2bf97e5b3e31f7735053f
-newest INBOX M0041 OUTBOX L0045
-
-
-
-
-
-
+# STATE G1 closed 5/5. G3 closed 6/6. Both regression. v10 COMPLETE: G1 5/5 malformed0, G3 6/6, gate 0/0/0, val 0.2257032135437275, steps676, checkpoint sha 9bb4110f. No promote per M0042. Rows v10 identity1400 tool1300 transform250 total2700 ratio0.9286 sha90864418. Open G2 G5 G6 G7.
